@@ -1,0 +1,6 @@
+{
+  "name": "ARKS",
+  "description": "Human Life, Intelligence & Digital Legacy Ecosystem unifying Health Intelligence, Personal AI & Twin, and Identity & Digital Legacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

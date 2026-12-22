@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FBF9F5;
+  --color-paper-subtle: #F3EFE8;
+  --color-paper-muted: #EBE6DF;
+  --color-ink: #1C1917;
+  --color-ink-secondary: #4A443D;
+  --color-ink-muted: #6E655B;
+  --color-line: #E5DFD5;
+  --color-line-strong: #D6CEBE;
+  --color-lapis: #1E3A8A;
+  --color-lapis-hover: #172E6E;
+  --color-lapis-soft: #EEF2FA;
+  --color-forest: #14532D;
+  --color-forest-soft: #EDF4EF;
+  --color-bronze: #78350F;
+  --color-bronze-soft: #F7F1EB;
+  --color-crimson: #991B1B;
+  --color-crimson-soft: #F9EFEF;
+
+  --font-display: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-lapis);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth hairline scrollbars inside reading & studio panes */
+.arks-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.arks-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.arks-scroll::-webkit-scrollbar-thumb {
+  background: #D6CEBE;
+  border-radius: 3px;
+}
+.arks-scroll::-webkit-scrollbar-thumb:hover {
+  background: #B8AEA0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
